@@ -1,10 +1,8 @@
 # PeopleIQ | HR Analytics Dashboard
 
 <p align="center">
-  <img src="assets/infographics/peopleiq-overview.svg" alt="PeopleIQ HR Analytics infographic with workforce metrics, report pages, and model evaluation" width="100%" />
+  <img src="assets/infographics/peopleiq-overview.svg" alt="Six-step PeopleIQ workflow: data ingestion, Power Query preparation, semantic modeling, DAX measures, interactive reporting and interpretation" width="100%" />
 </p>
-
-<p align="center"><sub>Project infographic · Synthetic demo data · <a href="assets/infographics/peopleiq-overview.svg">View full-size SVG</a></sub></p>
 
 **A self-contained Power BI portfolio project for workforce analytics, attrition analysis, compensation and performance, and illustrative predictive risk reporting.**
 
@@ -17,13 +15,24 @@
 
 ## Contents
 
-[Overview](#overview) · [Workforce snapshot](#workforce-snapshot) · [Dashboard pages](#dashboard-pages) · [Data and semantic model](#data-and-semantic-model) · [Predictive analytics](#predictive-analytics--demo-evaluation) · [Getting started](#getting-started) · [Repository structure](#repository-structure)
+[Overview](#overview) · [Analytical workflow](#analytical-workflow) · [Workforce snapshot](#workforce-snapshot) · [Dashboard pages](#dashboard-pages) · [Data and semantic model](#data-and-semantic-model) · [Predictive analytics](#predictive-analytics--demo-evaluation) · [Getting started](#getting-started) · [Repository structure](#repository-structure)
 
 ## Overview
 
 PeopleIQ brings employee demographics, retention indicators, pay, satisfaction, and model evaluation into a four-page interactive report. It is designed to demonstrate how HR metrics can be defined, modeled, and communicated in Power BI.
 
 The project uses synthetic data embedded directly in its Power Query definitions. No external CSV, database, Python environment, or credentials are required to refresh the existing report.
+
+## Analytical workflow
+
+| Stage | Implementation | Output |
+| --- | --- | --- |
+| 01 — Ingest | Decode and decompress the embedded CSV snapshots | Four source tables |
+| 02 — Prepare | Set data types, generate age and tenure sort keys, retain the six leading features | Analysis-ready fields |
+| 03 — Model | Connect Employees and RiskSummary to DimDepartment | Two one-to-many relationships |
+| 04 — Calculate | Implement reusable DAX measures for workforce and risk KPIs | 66 measures |
+| 05 — Visualize | Build report pages, slicers and navigation | Four report pages, 82 visual definitions |
+| 06 — Interpret | Compare observed attrition and precomputed model performance | Workforce and model evaluation metrics |
 
 ## Workforce snapshot
 
