@@ -1,7 +1,7 @@
 # PeopleIQ | HR Analytics Dashboard
 
 <p align="center">
-  <img src="assets/infographics/peopleiq-overview.svg" alt="Six-step PeopleIQ workflow: data ingestion, Power Query preparation, semantic modeling, DAX measures, interactive reporting and interpretation" width="100%" />
+  <img src="assets/infographics/peopleiq-overview.svg" alt="PeopleIQ 16:9 workflow diagram with six analytical stages, forward arrows and conceptual feedback loops" width="100%" />
 </p>
 
 **A self-contained Power BI portfolio project for workforce analytics, attrition analysis, compensation and performance, and illustrative predictive risk reporting.**
