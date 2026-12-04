@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+<title id="title">PeopleIQ HR Analytics — project infographic</title>
+<desc id="desc">Synthetic workforce snapshot: 1600 records, 1174 stayed, 426 left, 26.6 percent attrition share. Four report pages and precomputed calibrated random forest evaluation: ROC AUC 0.6556 versus baseline 0.5000, recall 8.49 percent at threshold 0.50. Portfolio demonstration only.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="750" rx="22" fill="#F3F6FC" stroke="none"/>
+<rect x="0" y="0" width="1200" height="149" rx="22" fill="#182844" stroke="none"/>
+<path d="M0 127H1200V149H0Z" fill="#182844"/>
+<rect x="40" y="26" width="10" height="90" rx="5" fill="#12A79D" stroke="none"/>
+<text x="68" y="45" font-size="16" fill="#A9C4FA" font-weight="700" letter-spacing="2">PEOPLEIQ  /  BUSINESS INTELLIGENCE</text>
+<text x="68" y="93" font-size="43" fill="#FFFFFF" font-weight="700" >HR Analytics Dashboard</text>
+<text x="68" y="124" font-size="19" fill="#D3E0F6" font-weight="400" >Workforce insights · retention · compensation · predictive reporting</text>
+<rect x="968" y="30" width="192" height="40" rx="20" fill="#31476B" stroke="none"/>
+<text x="1064" y="56" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle">PORTFOLIO PROJECT</text>
+<rect x="40" y="174" width="268" height="110" rx="14" fill="#FFFFFF" stroke="#DCE5F2"/><rect x="56" y="194" width="5" height="68" rx="2" fill="#4E70E7" stroke="none"/><text x="73" y="227" font-size="40" fill="#182844" font-weight="700" >1,600</text><text x="73" y="254" font-size="18" fill="#52637C" font-weight="500" >Employee records</text><rect x="324" y="174" width="268" height="110" rx="14" fill="#FFFFFF" stroke="#DCE5F2"/><rect x="340" y="194" width="5" height="68" rx="2" fill="#12A79D" stroke="none"/><text x="357" y="227" font-size="40" fill="#182844" font-weight="700" >1,174</text><text x="357" y="254" font-size="18" fill="#52637C" font-weight="500" >Stayed</text><rect x="608" y="174" width="268" height="110" rx="14" fill="#FFFFFF" stroke="#DCE5F2"/><rect x="624" y="194" width="5" height="68" rx="2" fill="#E76570" stroke="none"/><text x="641" y="227" font-size="40" fill="#182844" font-weight="700" >426</text><text x="641" y="254" font-size="18" fill="#52637C" font-weight="500" >Left</text><rect x="892" y="174" width="268" height="110" rx="14" fill="#FFFFFF" stroke="#DCE5F2"/><rect x="908" y="194" width="5" height="68" rx="2" fill="#EAA65E" stroke="none"/><text x="925" y="227" font-size="40" fill="#182844" font-weight="700" >26.6%</text><text x="925" y="254" font-size="18" fill="#52637C" font-weight="500" >Attrition share</text>
+<text x="40" y="318" font-size="14" fill="#52637C" font-weight="700" letter-spacing="1.8">WORKFORCE SNAPSHOT</text>
+<rect x="40" y="333" width="1120" height="19" rx="9" fill="#E76570" stroke="none"/>
+<path d="M49 333H861.8V352H49A9 9 0 0 1 40 343V342A9 9 0 0 1 49 333Z" fill="#12A79D"/>
+<text x="40" y="376" font-size="17" fill="#087D76" font-weight="700" >73.4% stayed</text>
+<text x="1160" y="376" font-size="17" fill="#B83F4C" font-weight="700" text-anchor="end">26.6% left</text>
+<text x="40" y="408" font-size="16" fill="#52637C" font-weight="700" letter-spacing="1.4">FOUR REPORT PAGES</text>
+<rect x="40" y="424" width="270" height="94" rx="12" fill="#FFFFFF" stroke="#DCE5F2"/><rect x="52" y="438" width="40" height="38" rx="8" fill="#EAF0FF" stroke="none"/><text x="72" y="463" font-size="19" fill="#4567F4" font-weight="700" text-anchor="middle">01</text><text x="103" y="459" font-size="19" fill="#182844" font-weight="700" >Overview</text><text x="103" y="485" font-size="15" fill="#52637C" font-weight="400" >Workforce composition</text><rect x="326" y="424" width="270" height="94" rx="12" fill="#FFFFFF" stroke="#DCE5F2"/><rect x="338" y="438" width="40" height="38" rx="8" fill="#EAF0FF" stroke="none"/><text x="358" y="463" font-size="19" fill="#4567F4" font-weight="700" text-anchor="middle">02</text><text x="389" y="459" font-size="19" fill="#182844" font-weight="700" >Attrition</text><text x="389" y="485" font-size="15" fill="#52637C" font-weight="400" >Retention &amp; overtime</text><rect x="40" y="532" width="270" height="94" rx="12" fill="#FFFFFF" stroke="#DCE5F2"/><rect x="52" y="546" width="40" height="38" rx="8" fill="#EAF0FF" stroke="none"/><text x="72" y="571" font-size="19" fill="#4567F4" font-weight="700" text-anchor="middle">03</text><text x="103" y="567" font-size="19" fill="#182844" font-weight="700" >Pay &amp; Performance</text><text x="103" y="593" font-size="15" fill="#52637C" font-weight="400" >Income &amp; satisfaction</text><rect x="326" y="532" width="270" height="94" rx="12" fill="#FFFFFF" stroke="#DCE5F2"/><rect x="338" y="546" width="40" height="38" rx="8" fill="#EAF0FF" stroke="none"/><text x="358" y="571" font-size="19" fill="#4567F4" font-weight="700" text-anchor="middle">04</text><text x="389" y="567" font-size="19" fill="#182844" font-weight="700" >Predictive</text><text x="389" y="593" font-size="15" fill="#52637C" font-weight="400" >Risk &amp; model evaluation</text>
+<rect x="614" y="392" width="546" height="244" rx="14" fill="#FFFFFF" stroke="#DCE5F2"/>
+<text x="634" y="424" font-size="16" fill="#52637C" font-weight="700" letter-spacing="1.2">PREDICTIVE MODEL SNAPSHOT</text>
+<text x="634" y="453" font-size="23" fill="#182844" font-weight="700" >Calibrated Random Forest</text>
+<text x="634" y="479" font-size="15" fill="#52637C" font-weight="400" >ROC-AUC  ·  400 holdout records</text>
+<text x="634" y="508" font-size="15" fill="#182844" font-weight="700" >Model</text>
+<rect x="730" y="493" width="350" height="18" rx="8" fill="#E9EEF7" stroke="none"/>
+<rect x="730" y="493" width="229.46" height="18" rx="8" fill="#4E70E7" stroke="none"/>
+<text x="1138" y="508" font-size="17" fill="#182844" font-weight="700" text-anchor="end">0.6556</text>
+<text x="634" y="542" font-size="15" fill="#182844" font-weight="700" >Baseline</text>
+<rect x="730" y="527" width="350" height="18" rx="8" fill="#E9EEF7" stroke="none"/>
+<rect x="730" y="527" width="175" height="18" rx="8" fill="#A2B5D2" stroke="none"/>
+<text x="1138" y="542" font-size="17" fill="#182844" font-weight="700" text-anchor="end">0.5000</text>
+<rect x="634" y="560" width="506" height="55" rx="10" fill="#FFF2E0" stroke="none"/>
+<text x="650" y="583" font-size="18" fill="#835317" font-weight="700" >Recall: 8.49% at threshold 0.50</text>
+<text x="650" y="602" font-size="14" fill="#835317" font-weight="400" >Precomputed demo outputs; no live inference.</text>
+<rect x="40" y="650" width="1120" height="45" rx="12" fill="#E5ECFC" stroke="none"/>
+<text x="60" y="678" font-size="18" fill="#344D88" font-weight="700" >POWER BI  /  POWER QUERY M  /  DAX  /  PBIP</text>
+<text x="1140" y="678" font-size="16" fill="#344D88" font-weight="600" text-anchor="end">4 tables  ·  66 measures  ·  82 visual definitions</text>
+<text x="40" y="724" font-size="15" fill="#52637C" font-weight="500" >Synthetic data only  •  Not for individual employment decisions</text>
+<text x="1160" y="724" font-size="15" fill="#52637C" font-weight="600" text-anchor="end">Mahmoud Wagdy  /  PeopleIQ</text>
+</g></svg>

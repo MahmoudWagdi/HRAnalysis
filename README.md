@@ -1,5 +1,11 @@
 # PeopleIQ | HR Analytics Dashboard
 
+<p align="center">
+  <img src="assets/infographics/peopleiq-overview.svg" alt="PeopleIQ HR Analytics infographic with workforce metrics, report pages, and model evaluation" width="100%" />
+</p>
+
+<p align="center"><sub>Project infographic · Synthetic demo data · <a href="assets/infographics/peopleiq-overview.svg">View full-size SVG</a></sub></p>
+
 **A self-contained Power BI portfolio project for workforce analytics, attrition analysis, compensation and performance, and illustrative predictive risk reporting.**
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-PBIP-F2C811?logo=powerbi&logoColor=black)
@@ -8,6 +14,10 @@
 ![Data](https://img.shields.io/badge/Data-Synthetic-64748B)
 
 [Open Power BI project](PeopleIQ_HR_Analytics.pbip) · [Download presentation](presentation/PeopleIQ_Animated.pptx) · [Arabic setup guide](docs/README_START_HERE_AR.md) · [Technical notes](docs/TECHNICAL_NOTES.md)
+
+## Contents
+
+[Overview](#overview) · [Workforce snapshot](#workforce-snapshot) · [Dashboard pages](#dashboard-pages) · [Data and semantic model](#data-and-semantic-model) · [Predictive analytics](#predictive-analytics--demo-evaluation) · [Getting started](#getting-started) · [Repository structure](#repository-structure)
 
 ## Overview
 
@@ -116,6 +126,8 @@ HRAnalysis/
 ├── presentation/
 │   └── PeopleIQ_Animated.pptx
 ├── assets/
+│   ├── infographics/
+│   │   └── peopleiq-overview.svg
 │   └── themes/
 │       └── PeopleIQ_Theme.json
 └── docs/
