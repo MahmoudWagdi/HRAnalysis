@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 334.18475118063,
+            "y": 54.934890822655689
+          },
+          "nodeIndex": "DimDepartment",
+          "nodeLineageTag": "73ee3464-29c5-4c19-8777-db3003d24e6d",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 618.36163941536,
+            "y": -17.740116544907437
+          },
+          "nodeIndex": "Employees",
+          "nodeLineageTag": "c4ecb75c-25cf-4500-84e6-2a45b0db5b10",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 852.36163941536,
+            "y": 66.129941727546282
+          },
+          "nodeIndex": "FeatureImportance",
+          "nodeLineageTag": "1684c0a2-10e7-4fdf-b6b2-52cf34a1aba1",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": -49.999999999999972
+          },
+          "nodeIndex": "RiskSummary",
+          "nodeLineageTag": "c9e46003-44c7-4969-b04b-b58942336b72",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

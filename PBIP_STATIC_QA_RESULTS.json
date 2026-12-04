@@ -1,0 +1,119 @@
+{
+  "status": "STATIC_QA_PASSED_DESKTOP_NOT_TESTED",
+  "pages": [
+    {
+      "page": "01 | Overview",
+      "visuals": 24,
+      "types": {
+        "slicer": 3,
+        "treemap": 1,
+        "clusteredColumnChart": 4,
+        "textbox": 3,
+        "cardVisual": 7,
+        "actionButton": 5,
+        "donutChart": 1
+      },
+      "overlaps": 0,
+      "interactions": 135
+    },
+    {
+      "page": "02 | Attrition",
+      "visuals": 24,
+      "types": {
+        "textbox": 3,
+        "clusteredColumnChart": 4,
+        "cardVisual": 7,
+        "slicer": 3,
+        "actionButton": 5,
+        "lineChart": 2
+      },
+      "overlaps": 0,
+      "interactions": 135
+    },
+    {
+      "page": "03 | Pay & Performance",
+      "visuals": 23,
+      "types": {
+        "actionButton": 5,
+        "textbox": 3,
+        "clusteredColumnChart": 3,
+        "slicer": 3,
+        "cardVisual": 6,
+        "donutChart": 1,
+        "lineChart": 2
+      },
+      "overlaps": 0,
+      "interactions": 126
+    },
+    {
+      "page": "04 | Predictive",
+      "visuals": 23,
+      "types": {
+        "cardVisual": 8,
+        "actionButton": 5,
+        "textbox": 3,
+        "treemap": 1,
+        "clusteredColumnChart": 3,
+        "donutChart": 1,
+        "columnChart": 1,
+        "slicer": 1
+      },
+      "overlaps": 0,
+      "interactions": 98
+    }
+  ],
+  "visual_types": {
+    "slicer": 10,
+    "treemap": 2,
+    "clusteredColumnChart": 14,
+    "textbox": 12,
+    "cardVisual": 28,
+    "actionButton": 20,
+    "donutChart": 3,
+    "lineChart": 4,
+    "columnChart": 1
+  },
+  "chart_count": 24,
+  "card_count": 28,
+  "horizontal_bar_count": 0,
+  "labels_enabled": 24,
+  "numeric_value_axes_hidden": 19,
+  "original_numeric_measures_unchanged": 39,
+  "kpi_display_measures_added": 27,
+  "calculated_display_and_sort_columns_added": 5,
+  "embedded_csv_hashes_unchanged": true,
+  "relationships_unchanged": true,
+  "page_interactions_and_nav_unchanged": true,
+  "desktop_tested": false,
+  "note": "Static checks cannot verify visual formatting behavior, DAX evaluation, label fitting, refresh or user interactions in Desktop.",
+  "revision": "REV9_FIXED",
+  "sort_columns_m_imported": [
+    "Employees[AgeBand Sort]",
+    "Employees[TenureBand Sort]"
+  ],
+  "imported_sort_columns_added": 2,
+  "sort_dependency_graph_acyclic": true,
+  "all_1600_sort_keys_verified_against_source": true,
+  "source_csv_counts": {
+    "Employees": 1600,
+    "RiskSummary": 9,
+    "FeatureImportance": 14,
+    "DimDepartment": 3
+  },
+  "band_distributions": {
+    "AgeBand": {
+      "40-49": 429,
+      "30-39": 400,
+      "50+": 437,
+      "Under 30": 334
+    },
+    "TenureBand": {
+      "11+ years": 498,
+      "0-2 years": 483,
+      "6-10 years": 329,
+      "3-5 years": 290
+    }
+  },
+  "report_files_byte_identical_to_rev8": true,
+  "all_measures_unchanged_from_rev8": true
+}

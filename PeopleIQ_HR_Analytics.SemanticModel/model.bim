@@ -1,0 +1,1506 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Employees\",\"RiskSummary\",\"FeatureImportance\",\"DimDepartment\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Entities": {
+              "employees.attrition_share__overtime_no_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Attrition Share - Overtime No (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "No overtime: left %": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.attrition_share__overtime_yes_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Attrition Share - Overtime Yes (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Overtime: left %": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.average_age_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Average Age (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Avg. age": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.average_commute_distance_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Average Commute Distance (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Avg. commute distance": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.average_monthly_income_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Average Monthly Income (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Avg. monthly pay": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.average_performance_rating_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Average Performance Rating (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Avg. performance": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.average_tenure_years_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Average Tenure (Years) (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Avg. tenure (yrs)": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.average_training_sessions_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Average Training Sessions (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Training sessions": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.average_years_since_promotion_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Average Years Since Promotion (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Years since promotion": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.employee_records_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Employee Records (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Employee records": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.employees_left_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Employees Left (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Left": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.employees_stayed_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Employees Stayed (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Stayed": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.higher_satisfaction_left_share_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Higher Satisfaction Left Share (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "High satisfaction: left %": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.holdout_average_precision_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Holdout Average Precision (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Avg. precision": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.holdout_baseline_ap_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Holdout Baseline AP (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Baseline AP": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.holdout_baseline_brier_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Holdout Baseline Brier (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Baseline Brier": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.holdout_brier_score_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Holdout Brier Score (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Brier score": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.holdout_precision_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Holdout Precision (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Precision @ 0.50": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.holdout_recall_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Holdout Recall (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Recall @ 0.50": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.holdout_rocauc_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Holdout ROC-AUC (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "ROC-AUC": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.holdout_test_records_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Holdout Test Records (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Test records": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.lower_satisfaction_left_share_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Lower Satisfaction Left Share (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Low satisfaction: left %": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.median_monthly_income_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Median Monthly Income (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Median monthly pay": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.overtime_attrition_gap_pp_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Overtime Attrition Gap (pp) (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Overtime gap (pp)": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.overtime_share_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Overtime Share (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Overtime share": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.satisfied_share_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Satisfied Share (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Satisfied share": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "employees.snapshot_attrition_share_kpi_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Employees",
+                    "ConceptualProperty": "Snapshot Attrition Share (KPI display)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Attrition share": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              }
+            },
+            "Language": "en-US",
+            "Version": "2.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "discourageImplicitMeasures": true,
+    "relationships": [
+      {
+        "name": "department_to_employees",
+        "fromColumn": "Department",
+        "fromTable": "Employees",
+        "toColumn": "Department",
+        "toTable": "DimDepartment"
+      },
+      {
+        "name": "department_to_risksummary",
+        "fromColumn": "Department",
+        "fromTable": "RiskSummary",
+        "toColumn": "Department",
+        "toTable": "DimDepartment"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Employees",
+        "columns": [
+          {
+            "name": "EmployeeNumber",
+            "dataType": "int64",
+            "isKey": true,
+            "lineageTag": "a2151e64-ebf1-4417-a870-e489909d912c",
+            "sourceColumn": "EmployeeNumber",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Age",
+            "dataType": "int64",
+            "lineageTag": "c5e55606-d9f2-44d8-b6f0-5f5217644706",
+            "sourceColumn": "Age",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gender",
+            "dataType": "string",
+            "lineageTag": "f9492125-9cec-4ec4-a6f7-7de3f975c7e2",
+            "sourceColumn": "Gender",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Department",
+            "dataType": "string",
+            "lineageTag": "f3e1fc31-a5a1-4fa5-a365-71f6b15f5de5",
+            "sourceColumn": "Department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobRole",
+            "dataType": "string",
+            "lineageTag": "fa208656-7172-4af9-a09d-cce3195fe7f8",
+            "sourceColumn": "JobRole",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobLevel",
+            "dataType": "int64",
+            "lineageTag": "bbf40232-2400-4988-b98c-73fb3243ede4",
+            "sourceColumn": "JobLevel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthlyIncome",
+            "dataType": "int64",
+            "lineageTag": "d9617b0c-4535-49bc-909f-a2c1ccc18f09",
+            "sourceColumn": "MonthlyIncome",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PerformanceRating",
+            "dataType": "int64",
+            "lineageTag": "fdd09fb6-8aa7-4d65-b324-ca03195dae5a",
+            "sourceColumn": "PerformanceRating",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobSatisfaction",
+            "dataType": "int64",
+            "lineageTag": "b4cf3c49-8029-4883-ae88-3a79434365cf",
+            "sourceColumn": "JobSatisfaction",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EnvironmentSatisfaction",
+            "dataType": "int64",
+            "lineageTag": "69604d88-f8ff-482d-afb7-094fa3143e74",
+            "sourceColumn": "EnvironmentSatisfaction",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RelationshipSatisfaction",
+            "dataType": "int64",
+            "lineageTag": "7b9407a3-3c47-4a9e-a720-3f146f1971b6",
+            "sourceColumn": "RelationshipSatisfaction",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobInvolvement",
+            "dataType": "int64",
+            "lineageTag": "8d5a2762-465c-4645-9ee9-cda8e12bb27e",
+            "sourceColumn": "JobInvolvement",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "WorkLifeBalance",
+            "dataType": "int64",
+            "lineageTag": "afff59a7-319c-459b-8533-0e633db40e52",
+            "sourceColumn": "WorkLifeBalance",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "OverTime",
+            "dataType": "string",
+            "lineageTag": "9abd1bab-c1b1-482b-bb63-6932e8c84458",
+            "sourceColumn": "OverTime",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "BusinessTravel",
+            "dataType": "string",
+            "lineageTag": "dc18ee69-48bd-4c8b-a79a-c603c70b78d1",
+            "sourceColumn": "BusinessTravel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DistanceFromHome",
+            "dataType": "int64",
+            "lineageTag": "99542136-4da8-49a4-88cb-77ab06b0b4b4",
+            "sourceColumn": "DistanceFromHome",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "YearsAtCompany",
+            "dataType": "int64",
+            "lineageTag": "01fb7f8c-9300-4071-8330-2b7fcc266c46",
+            "sourceColumn": "YearsAtCompany",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "TotalWorkingYears",
+            "dataType": "int64",
+            "lineageTag": "feb77042-1d2b-4f45-91b8-0a1954226ed0",
+            "sourceColumn": "TotalWorkingYears",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "YearsInCurrentRole",
+            "dataType": "int64",
+            "lineageTag": "069a8f0c-1545-4ce1-abca-beeee62b8984",
+            "sourceColumn": "YearsInCurrentRole",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "YearsSinceLastPromotion",
+            "dataType": "int64",
+            "lineageTag": "bbbd15f5-34df-49a0-af77-b27cafc7da06",
+            "sourceColumn": "YearsSinceLastPromotion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "YearsWithCurrManager",
+            "dataType": "int64",
+            "lineageTag": "8141dce5-1e82-4d97-86a3-a52213f7d7b8",
+            "sourceColumn": "YearsWithCurrManager",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NumCompaniesWorked",
+            "dataType": "int64",
+            "lineageTag": "2fe98ace-8392-434d-86df-812f3c385a52",
+            "sourceColumn": "NumCompaniesWorked",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "TrainingTimesLastYear",
+            "dataType": "int64",
+            "lineageTag": "1d44d1ff-83aa-4ff4-866e-6ec0f1e7a650",
+            "sourceColumn": "TrainingTimesLastYear",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Education",
+            "dataType": "int64",
+            "lineageTag": "28ebc8e3-278e-4d3f-a8de-6eaf7a47ac3f",
+            "sourceColumn": "Education",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EducationField",
+            "dataType": "string",
+            "lineageTag": "a066a534-9469-4b7c-9aa0-760b10be4ef2",
+            "sourceColumn": "EducationField",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MaritalStatus",
+            "dataType": "string",
+            "lineageTag": "f416f6a4-7b10-4722-ac3f-078775856e7c",
+            "sourceColumn": "MaritalStatus",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "StockOptionLevel",
+            "dataType": "int64",
+            "lineageTag": "bc1ebef3-a377-4f60-913b-9ab5e1519ca9",
+            "sourceColumn": "StockOptionLevel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Attrition",
+            "dataType": "string",
+            "lineageTag": "1da9b13a-f719-464c-8edd-b63673497f55",
+            "sourceColumn": "Attrition",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AttritionFlag",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "e2a92710-b9d8-47cf-9c94-9e2cdab40a08",
+            "sourceColumn": "AttritionFlag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EmployeeStatus",
+            "dataType": "string",
+            "lineageTag": "2698f64c-bb30-4c2a-9085-a051e8640dc6",
+            "sourceColumn": "EmployeeStatus",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AgeBand",
+            "dataType": "string",
+            "lineageTag": "a75585e1-a082-46b0-bef9-25d6e75a4911",
+            "sortByColumn": "AgeBand Sort",
+            "sourceColumn": "AgeBand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "TenureBand",
+            "dataType": "string",
+            "lineageTag": "c0965d37-5076-4636-af45-e77657739873",
+            "sortByColumn": "TenureBand Sort",
+            "sourceColumn": "TenureBand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobSatisfactionLabel",
+            "dataType": "string",
+            "lineageTag": "4975b683-4daf-4cbc-a4ef-c8071769f28c",
+            "sourceColumn": "JobSatisfactionLabel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "WorkLifeBalanceLabel",
+            "dataType": "string",
+            "lineageTag": "5a7a38ea-af66-49ba-8fe6-6bdb9384fbb0",
+            "sourceColumn": "WorkLifeBalanceLabel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AgeBand Sort",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "de115506-eb2f-491b-be7b-f65a2e3939c1",
+            "sourceColumn": "AgeBand Sort",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "TenureBand Sort",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "148184a7-ef9a-4cab-abab-003045cff010",
+            "sourceColumn": "TenureBand Sort",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Job Role Display",
+            "dataType": "string",
+            "expression": "SWITCH('Employees'[JobRole], \"Healthcare Representative\", \"Healthcare rep.\", \"Laboratory Technician\", \"Lab technician\", \"Manufacturing Director\", \"Mfg. director\", \"Research Director\", \"Research director\", \"Research Scientist\", \"Research scientist\", \"Sales Representative\", \"Sales rep.\", \"Sales Executive\", \"Sales executive\", \"Human Resources\", \"HR\", \"Manager\", \"Manager\", 'Employees'[JobRole])",
+            "lineageTag": "40bc3a0d-2b18-4060-b8ed-31defb26cd1d",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Travel Display",
+            "dataType": "string",
+            "expression": "SWITCH('Employees'[BusinessTravel], \"Non-Travel\", \"No travel\", \"Travel_Frequently\", \"Frequent\", \"Travel_Rarely\", \"Occasional\", 'Employees'[BusinessTravel])",
+            "lineageTag": "1f7e849c-ffc7-473a-91fd-bd56802aec3e",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "c4ecb75c-25cf-4500-84e6-2a45b0db5b10",
+        "measures": [
+          {
+            "name": "Employee Records",
+            "expression": "COUNTROWS(Employees)",
+            "formatString": "#,##0",
+            "lineageTag": "24d1348a-2b99-480e-b654-5b6e8ee3962a"
+          },
+          {
+            "name": "Employees Left",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Employees), KEEPFILTERS(Employees[Attrition] = \"Yes\")), 0)",
+            "formatString": "#,##0",
+            "lineageTag": "1d9c9532-cd9a-44f7-8a1e-7940a987e4d1"
+          },
+          {
+            "name": "Employees Stayed",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Employees), KEEPFILTERS(Employees[Attrition] = \"No\")), 0)",
+            "formatString": "#,##0",
+            "lineageTag": "15e64045-0416-4e42-8cc9-a41f4741933c"
+          },
+          {
+            "name": "Snapshot Attrition Share",
+            "expression": "DIVIDE([Employees Left], [Employee Records])",
+            "formatString": "0.0%",
+            "lineageTag": "785f8b68-1470-4c3d-91c3-1fabdb8213ef"
+          },
+          {
+            "name": "Average Monthly Income",
+            "expression": "AVERAGE(Employees[MonthlyIncome])",
+            "formatString": "#,##0.0",
+            "lineageTag": "bd6afd62-2936-4ad4-88e8-f3ccad6b8c46"
+          },
+          {
+            "name": "Median Monthly Income",
+            "expression": "MEDIAN(Employees[MonthlyIncome])",
+            "formatString": "#,##0.0",
+            "lineageTag": "80137231-e3d1-4845-8177-5915f999ba12"
+          },
+          {
+            "name": "Average Job Satisfaction",
+            "expression": "AVERAGE(Employees[JobSatisfaction])",
+            "formatString": "#,##0.0",
+            "lineageTag": "11ffa081-375c-4cf2-ab43-429ff831a26f"
+          },
+          {
+            "name": "Average Work Life Balance",
+            "expression": "AVERAGE(Employees[WorkLifeBalance])",
+            "formatString": "#,##0.0",
+            "lineageTag": "0276fa3a-4ba9-468c-b753-0ef328742f3e"
+          },
+          {
+            "name": "Average Performance Rating",
+            "expression": "AVERAGE(Employees[PerformanceRating])",
+            "formatString": "#,##0.0",
+            "lineageTag": "ce1acc92-6b92-42fc-8713-05b4d6f2bc72"
+          },
+          {
+            "name": "Average Tenure (Years)",
+            "expression": "AVERAGE(Employees[YearsAtCompany])",
+            "formatString": "#,##0.0",
+            "lineageTag": "2094f38b-b923-4653-8809-4954f774b9e5"
+          },
+          {
+            "name": "Overtime Employees",
+            "expression": "COALESCE(CALCULATE([Employee Records], KEEPFILTERS(Employees[OverTime] = \"Yes\")), 0)",
+            "formatString": "#,##0",
+            "lineageTag": "0f03051f-443f-4bc4-af3c-b696cea965a4"
+          },
+          {
+            "name": "Overtime Share",
+            "expression": "DIVIDE([Overtime Employees], [Employee Records])",
+            "formatString": "0.0%",
+            "lineageTag": "ecda742b-ae5b-473a-a204-0b5d433372e0"
+          },
+          {
+            "name": "Attrition Share - Overtime Yes",
+            "expression": "CALCULATE([Snapshot Attrition Share], KEEPFILTERS(Employees[OverTime] = \"Yes\"))",
+            "formatString": "0.0%",
+            "lineageTag": "407a80da-e129-43e6-bc83-7bf9edf1a858"
+          },
+          {
+            "name": "Attrition Share - Overtime No",
+            "expression": "CALCULATE([Snapshot Attrition Share], KEEPFILTERS(Employees[OverTime] = \"No\"))",
+            "formatString": "0.0%",
+            "lineageTag": "77dd2bab-7227-4b4c-bf5c-6ff5008147bc"
+          },
+          {
+            "name": "Overtime Attrition Gap (pp)",
+            "expression": "VAR YesShare = [Attrition Share - Overtime Yes] VAR NoShare = [Attrition Share - Overtime No] RETURN IF(ISBLANK(YesShare) || ISBLANK(NoShare), BLANK(), 100 * (YesShare - NoShare))",
+            "formatString": "#,##0.0",
+            "lineageTag": "681d3769-e9ba-45b3-b948-b3c68331ba9d"
+          },
+          {
+            "name": "Satisfied Employee Records",
+            "expression": "COALESCE(CALCULATE([Employee Records], KEEPFILTERS(Employees[JobSatisfaction] >= 3)), 0)",
+            "formatString": "#,##0",
+            "lineageTag": "cbb55509-29c6-4a2d-a667-4db911f13b3d"
+          },
+          {
+            "name": "Satisfied Share",
+            "expression": "DIVIDE([Satisfied Employee Records], [Employee Records])",
+            "formatString": "0.0%",
+            "lineageTag": "9098ca4b-d879-49e8-8226-a7d07d51b305"
+          },
+          {
+            "name": "Lower Satisfaction Records",
+            "expression": "CALCULATE([Employee Records], KEEPFILTERS(Employees[JobSatisfaction] <= 2))",
+            "formatString": "#,##0",
+            "lineageTag": "3f7f048e-93ef-4e39-8253-fbbae691db29"
+          },
+          {
+            "name": "Lower Satisfaction Left",
+            "expression": "CALCULATE([Employees Left], KEEPFILTERS(Employees[JobSatisfaction] <= 2))",
+            "formatString": "#,##0",
+            "lineageTag": "49eb6e3e-571a-4137-bac6-ef4ce6a3363a"
+          },
+          {
+            "name": "Lower Satisfaction Left Share",
+            "expression": "DIVIDE([Lower Satisfaction Left], [Lower Satisfaction Records])",
+            "formatString": "0.0%",
+            "lineageTag": "3ff9b4cf-6e02-4674-a55b-62393d6fb941"
+          },
+          {
+            "name": "Higher Satisfaction Left Share",
+            "expression": "CALCULATE([Snapshot Attrition Share], KEEPFILTERS(Employees[JobSatisfaction] >= 3))",
+            "formatString": "0.0%",
+            "lineageTag": "db13bbf1-2f50-4e6c-8c30-d73fdfb4c35c"
+          },
+          {
+            "name": "Holdout ROC-AUC",
+            "expression": "0.6556",
+            "formatString": "0.000",
+            "lineageTag": "31433d31-9f26-4e94-ad49-7487dc0ec7fc"
+          },
+          {
+            "name": "Holdout Average Precision",
+            "expression": "0.3940",
+            "formatString": "0.000",
+            "lineageTag": "5488116c-ff1c-47bb-a08c-eaac82800ddf"
+          },
+          {
+            "name": "Holdout Baseline AP",
+            "expression": "0.2650",
+            "formatString": "0.000",
+            "lineageTag": "9f4b42e5-af6f-4b1c-80b8-791c639ba6af"
+          },
+          {
+            "name": "Holdout Test Records",
+            "expression": "400",
+            "formatString": "#,##0",
+            "lineageTag": "4ebcf569-64a7-4a87-abcf-7b834ddde065"
+          },
+          {
+            "name": "Holdout Precision",
+            "expression": "0.5294",
+            "formatString": "0.0%",
+            "lineageTag": "f48b0e0c-dfd6-4937-b9d2-f4cac22fde15"
+          },
+          {
+            "name": "Holdout Recall",
+            "expression": "0.0849",
+            "formatString": "0.0%",
+            "lineageTag": "339ffe77-4e50-4a04-afeb-87890f46537d"
+          },
+          {
+            "name": "Holdout Brier Score",
+            "expression": "0.1839",
+            "formatString": "0.0000",
+            "lineageTag": "7ef0729f-8cd1-4ac8-b913-a8b2ee0eac01"
+          },
+          {
+            "name": "Holdout Baseline Brier",
+            "expression": "0.1948",
+            "formatString": "0.0000",
+            "lineageTag": "1f877af6-50fe-4ac1-9ff6-f19647817765"
+          },
+          {
+            "name": "Average Age",
+            "expression": "AVERAGE(Employees[Age])",
+            "formatString": "0.0",
+            "lineageTag": "f507edcd-9bda-4be7-b615-ec819278b322"
+          },
+          {
+            "name": "Average Commute Distance",
+            "expression": "AVERAGE(Employees[DistanceFromHome])",
+            "formatString": "0.0",
+            "lineageTag": "dc55ac78-dfb2-4dc3-b634-1a72a65b8762"
+          },
+          {
+            "name": "Average Years Since Promotion",
+            "expression": "AVERAGE(Employees[YearsSinceLastPromotion])",
+            "formatString": "0.0",
+            "lineageTag": "cc3572c1-9906-456c-87ba-545c65202ee8"
+          },
+          {
+            "name": "Average Training Sessions",
+            "expression": "AVERAGE(Employees[TrainingTimesLastYear])",
+            "formatString": "0.0",
+            "lineageTag": "200d25a8-86d1-4e94-85ed-397ff63d031e"
+          },
+          {
+            "name": "Average Age (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Average Age] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0\", \"en-US\"))",
+            "lineageTag": "d00c3758-712c-4910-be7e-9c2f232ca81d"
+          },
+          {
+            "name": "Employees Left (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Employees Left] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"#,##0\", \"en-US\"))",
+            "lineageTag": "6c5178f7-afc2-4168-b38b-a8b4e21f3ca1"
+          },
+          {
+            "name": "Employee Records (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Employee Records] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"#,##0\", \"en-US\"))",
+            "lineageTag": "667e6e64-310a-45e0-80b9-b1adc40ce691"
+          },
+          {
+            "name": "Snapshot Attrition Share (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Snapshot Attrition Share] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0%\", \"en-US\"))",
+            "lineageTag": "4e28dcff-4790-4e1c-91f7-c14289a8058f"
+          },
+          {
+            "name": "Average Tenure (Years) (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Average Tenure (Years)] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"#,##0.0\", \"en-US\"))",
+            "lineageTag": "31ceb905-5a77-4175-be61-1d59c149b75d"
+          },
+          {
+            "name": "Average Monthly Income (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Average Monthly Income] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"#,##0\", \"en-US\"))",
+            "lineageTag": "dead8d7e-25d6-4b56-8a41-06cf413616d9"
+          },
+          {
+            "name": "Employees Stayed (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Employees Stayed] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"#,##0\", \"en-US\"))",
+            "lineageTag": "d1c0f6d6-8bf0-46b3-9d07-ab116b8eb260"
+          },
+          {
+            "name": "Overtime Share (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Overtime Share] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0%\", \"en-US\"))",
+            "lineageTag": "3129212b-8327-4da7-8890-4363988b5784"
+          },
+          {
+            "name": "Attrition Share - Overtime No (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Attrition Share - Overtime No] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0%\", \"en-US\"))",
+            "lineageTag": "02107c73-a7db-4a71-8dcd-f8de5070f83e"
+          },
+          {
+            "name": "Higher Satisfaction Left Share (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Higher Satisfaction Left Share] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0%\", \"en-US\"))",
+            "lineageTag": "9dfef726-93c3-4406-b104-b10fcd1b9c0e"
+          },
+          {
+            "name": "Attrition Share - Overtime Yes (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Attrition Share - Overtime Yes] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0%\", \"en-US\"))",
+            "lineageTag": "3bf1504d-b630-4b82-abb4-f280894adfd3"
+          },
+          {
+            "name": "Lower Satisfaction Left Share (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Lower Satisfaction Left Share] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0%\", \"en-US\"))",
+            "lineageTag": "8b413d3e-528d-47f8-a724-3e17605d6c32"
+          },
+          {
+            "name": "Average Commute Distance (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Average Commute Distance] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0\", \"en-US\"))",
+            "lineageTag": "7e850725-7b56-44cf-ab5b-8f45400ac4a6"
+          },
+          {
+            "name": "Overtime Attrition Gap (pp) (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Overtime Attrition Gap (pp)] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"#,##0.0\", \"en-US\"))",
+            "lineageTag": "80e8eef6-3f02-484c-b12b-b99ebe9708a4"
+          },
+          {
+            "name": "Average Performance Rating (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Average Performance Rating] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"#,##0.0\", \"en-US\"))",
+            "lineageTag": "073fe2b8-495f-4113-91fd-9c537bdb1853"
+          },
+          {
+            "name": "Median Monthly Income (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Median Monthly Income] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"#,##0\", \"en-US\"))",
+            "lineageTag": "8b62e21b-3171-4ac1-adca-0ad8d2683074"
+          },
+          {
+            "name": "Satisfied Share (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Satisfied Share] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0%\", \"en-US\"))",
+            "lineageTag": "383bc2a0-3212-49da-9e75-6aa16d765ae6"
+          },
+          {
+            "name": "Average Training Sessions (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Average Training Sessions] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0\", \"en-US\"))",
+            "lineageTag": "e4cdc033-aa32-49d3-ab73-7e7ba73089f5"
+          },
+          {
+            "name": "Average Years Since Promotion (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Average Years Since Promotion] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0\", \"en-US\"))",
+            "lineageTag": "d75c9019-c5b7-4d21-9086-1c28cc3b5064"
+          },
+          {
+            "name": "Holdout Recall (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Holdout Recall] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0%\", \"en-US\"))",
+            "lineageTag": "8ea38569-206c-4bb6-9319-85612304225c"
+          },
+          {
+            "name": "Holdout Baseline AP (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Holdout Baseline AP] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.000\", \"en-US\"))",
+            "lineageTag": "131a1b16-06e3-41d7-9a08-05148db41bd7"
+          },
+          {
+            "name": "Holdout Brier Score (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Holdout Brier Score] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0000\", \"en-US\"))",
+            "lineageTag": "ea5bd019-8614-4fc7-b0cc-adf512848fde"
+          },
+          {
+            "name": "Holdout Baseline Brier (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Holdout Baseline Brier] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0000\", \"en-US\"))",
+            "lineageTag": "85371f24-321c-4429-8a49-db09a11d5d4c"
+          },
+          {
+            "name": "Holdout Test Records (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Holdout Test Records] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"#,##0\", \"en-US\"))",
+            "lineageTag": "22d29294-b6f8-40ad-a201-a7a0437aaea3"
+          },
+          {
+            "name": "Holdout Precision (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Holdout Precision] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.0%\", \"en-US\"))",
+            "lineageTag": "0f640c9c-2d4b-4117-97f6-0da3d8f1432d"
+          },
+          {
+            "name": "Holdout ROC-AUC (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Holdout ROC-AUC] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.000\", \"en-US\"))",
+            "lineageTag": "23218754-3fce-479d-89fc-201436c4f916"
+          },
+          {
+            "name": "Holdout Average Precision (KPI display)",
+            "displayFolder": "KPI display (exact text)",
+            "expression": "VAR KPIValue = [Holdout Average Precision] RETURN IF(ISBLANK(KPIValue), \"—\", FORMAT(KPIValue, \"0.000\", \"en-US\"))",
+            "lineageTag": "779b201b-bd67-4a8d-b497-d3147db464a3"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Employees",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    CompressedCsv = Binary.FromText(\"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\", BinaryEncoding.Base64),",
+                "    DecodedCsv = Binary.Decompress(CompressedCsv, Compression.GZip),",
+                "    Rows = Csv.Document(DecodedCsv, [Delimiter=\",\", Columns=34, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"EmployeeNumber\", Int64.Type}, {\"Age\", Int64.Type}, {\"Gender\", type text}, {\"Department\", type text}, {\"JobRole\", type text}, {\"JobLevel\", Int64.Type}, {\"MonthlyIncome\", Int64.Type}, {\"PerformanceRating\", Int64.Type}, {\"JobSatisfaction\", Int64.Type}, {\"EnvironmentSatisfaction\", Int64.Type}, {\"RelationshipSatisfaction\", Int64.Type}, {\"JobInvolvement\", Int64.Type}, {\"WorkLifeBalance\", Int64.Type}, {\"OverTime\", type text}, {\"BusinessTravel\", type text}, {\"DistanceFromHome\", Int64.Type}, {\"YearsAtCompany\", Int64.Type}, {\"TotalWorkingYears\", Int64.Type}, {\"YearsInCurrentRole\", Int64.Type}, {\"YearsSinceLastPromotion\", Int64.Type}, {\"YearsWithCurrManager\", Int64.Type}, {\"NumCompaniesWorked\", Int64.Type}, {\"TrainingTimesLastYear\", Int64.Type}, {\"Education\", Int64.Type}, {\"EducationField\", type text}, {\"MaritalStatus\", type text}, {\"StockOptionLevel\", Int64.Type}, {\"Attrition\", type text}, {\"AttritionFlag\", Int64.Type}, {\"EmployeeStatus\", type text}, {\"AgeBand\", type text}, {\"TenureBand\", type text}, {\"JobSatisfactionLabel\", type text}, {\"WorkLifeBalanceLabel\", type text}}, \"en-US\"),",
+                "    WithAgeSort = Table.AddColumn(Typed, \"AgeBand Sort\", each if [Age] = null then 99 else if [Age] < 30 then 1 else if [Age] < 40 then 2 else if [Age] < 50 then 3 else 4, Int64.Type),",
+                "    WithTenureSort = Table.AddColumn(WithAgeSort, \"TenureBand Sort\", each if [YearsAtCompany] = null then 99 else if [YearsAtCompany] <= 2 then 1 else if [YearsAtCompany] <= 5 then 2 else if [YearsAtCompany] <= 10 then 3 else 4, Int64.Type)",
+                "in",
+                "    WithTenureSort"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RiskSummary",
+        "columns": [
+          {
+            "name": "Department",
+            "dataType": "string",
+            "lineageTag": "341c11d9-0d25-4b25-b666-1272dc0bddff",
+            "sourceColumn": "Department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RiskBand",
+            "dataType": "string",
+            "lineageTag": "1fc19453-2641-4a93-900c-ee6f18a0c891",
+            "sourceColumn": "RiskBand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "employees",
+            "dataType": "int64",
+            "lineageTag": "7f2fda7d-1b32-43ab-8dae-770e679162e4",
+            "sourceColumn": "employees",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_risk_score",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0000",
+            "lineageTag": "47cff115-44d7-4857-bdf6-ecc501a4d4b0",
+            "sourceColumn": "avg_risk_score",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Risk Band Display",
+            "dataType": "string",
+            "expression": "SWITCH('RiskSummary'[RiskBand], \"Lower 50% group\", \"Lower 50%\", \"Middle 30% group\", \"Middle 30%\", \"Top 20% review group\", \"Top 20% review\", 'RiskSummary'[RiskBand])",
+            "lineageTag": "7e01a395-ac81-4cfb-b8fb-f59f1d1ac3d7",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "c9e46003-44c7-4969-b04b-b58942336b72",
+        "measures": [
+          {
+            "name": "High Priority Group Count",
+            "expression": "COALESCE(CALCULATE(SUM(RiskSummary[employees]), KEEPFILTERS(RiskSummary[RiskBand] = \"Top 20% review group\")), 0)",
+            "formatString": "#,##0",
+            "lineageTag": "6f15f755-6ef9-4af5-a01c-5f837d4cc42b"
+          },
+          {
+            "name": "Current Employee Risk Summary Count",
+            "expression": "SUM(RiskSummary[employees])",
+            "formatString": "#,##0",
+            "lineageTag": "7b22905f-aaca-4b70-8477-630fdf743c55"
+          },
+          {
+            "name": "Average Risk Score - Segment",
+            "expression": "DIVIDE(SUMX(RiskSummary, RiskSummary[employees] * RiskSummary[avg_risk_score]), SUM(RiskSummary[employees]))",
+            "formatString": "0.000",
+            "lineageTag": "5b21bb89-fb91-4a60-859a-aee7c024e707"
+          },
+          {
+            "name": "Risk Segment Count",
+            "expression": "SUM(RiskSummary[employees])",
+            "formatString": "#,##0",
+            "lineageTag": "c18edb64-5c7f-4edd-906f-679a4e511c15"
+          },
+          {
+            "name": "Top Review Group Share",
+            "expression": "DIVIDE([High Priority Group Count], [Current Employee Risk Summary Count])",
+            "formatString": "0.0%",
+            "lineageTag": "93042c13-a803-4a3f-9b6c-0195f95f47df"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "RiskSummary",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    CompressedCsv = Binary.FromText(\"H4sIAAAAAAAC/3WQOw+CMBSFd35FF50aQx9QuxoGB13QnTRwo8RCm/KK/94ixEFgvfc7OV9OAla5toK6xWnZvE6qLjBUVps3QINV/8icP2dNbhwE565SNUqhMZ3L/ftiBnAoCnfo4UxnsRA4PJBILMBrWRQaEPuRPPIkFVQu0LuxiHrOQV/CMONEepyHcRx4EJTLn2iPEuhBG/t1/zdhZFKRZCuxUCJHOjltJdbN+JjiY+ym9MomRLLRJI7lDCyL6TQGYzOxWiT42EMEDz66VHznswEAAA==\", BinaryEncoding.Base64),",
+                "    DecodedCsv = Binary.Decompress(CompressedCsv, Compression.GZip),",
+                "    Rows = Csv.Document(DecodedCsv, [Delimiter=\",\", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Department\", type text}, {\"RiskBand\", type text}, {\"employees\", Int64.Type}, {\"avg_risk_score\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FeatureImportance",
+        "columns": [
+          {
+            "name": "feature",
+            "dataType": "string",
+            "lineageTag": "e2c72e3c-ff4a-4d76-90d3-5bae2aa2ea61",
+            "sourceColumn": "feature",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "auc_decrease_mean",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0000",
+            "lineageTag": "c04b8535-6f64-4b1d-9d26-471058ef8a90",
+            "sourceColumn": "auc_decrease_mean",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "auc_decrease_std",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0000",
+            "lineageTag": "43877060-41d1-43fc-911b-92f12f65f53e",
+            "sourceColumn": "auc_decrease_std",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Feature Display",
+            "dataType": "string",
+            "expression": "SWITCH('FeatureImportance'[feature], \"OverTime\", \"Overtime\", \"JobSatisfaction\", \"Job satisfaction\", \"WorkLifeBalance\", \"Work-life balance\", \"YearsSinceLastPromotion\", \"Years since promo.\", \"MonthlyIncome\", \"Monthly income\", \"TrainingTimesLastYear\", \"Training sessions\", 'FeatureImportance'[feature])",
+            "lineageTag": "098f413d-e1a9-4244-91ec-f3bf0cf9257c",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "1684c0a2-10e7-4fdf-b6b2-52cf34a1aba1",
+        "measures": [
+          {
+            "name": "Feature Importance AUC Drop",
+            "expression": "SUM(FeatureImportance[auc_decrease_mean])",
+            "formatString": "0.000",
+            "lineageTag": "ca36b641-7230-4866-9739-3b9f1bc20b74"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FeatureImportance",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    CompressedCsv = Binary.FromText(\"H4sIAAAAAAAC/1VS207VUBB977egmcue26OIRg1GAiTGJ1IP+2AjpyVtIeHvnX0KJrw07XTWrMvMvvbr41xP+sfdzW3dzbVf6s2h9uPbyrLedj+e6nw9HOoJvEcshaC4oAkBIWcNyFjYQJVLe0fpvk2/r/p1WPb9bh2msTWxMquFu0EJFGs1cBVFclMAgeDu5zT/PR/29bS/78ddIwSEQAAq7IbIJHEEmnEh4QAozEZJ+av283I1JOq8X9aLeTpMr9TgEqGq5KigYXossgtrScUSZi7d92lc/9w/fx1309FqkpLkzxRLrq4cm+ZiEeCgzvmUFH0998M4jHctoqWRNynHVgyPYgIsFIaKGy+VVoVUUzAysO5sWNZm93OK/vJKjk6kKJ6+3ZmPQSdpTsuxKlQy/9Jd1Hk/zYeGvszAx7uTd60PUNJYQnMtGTe5vOgB4cJpnUxzeunO6kM/r4c6ri9A9VRECO6FxWmLqmARTJRCAY7wLewP68fp8NCPzxs0MUW8WK4GLCUekZLJpVvOBBRZrPs0Pg3zNDbGNxeyjUhP4ZKnZZEHFltgqSYYSSHPSz2A23md16d6v6EoDyvTNEEkRsaNOQEMYm3fnoeXXk8fl2Gsy5L7+o/lkMiOPER2tJcNU6CK59bTMHMQNcLL6b5uGDWmnO5Ibb0kW7bctpmfaBm5JeYftS7mqmEDAAA=\", BinaryEncoding.Base64),",
+                "    DecodedCsv = Binary.Decompress(CompressedCsv, Compression.GZip),",
+                "    Rows = Csv.Document(DecodedCsv, [Delimiter=\",\", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"feature\", type text}, {\"auc_decrease_mean\", type number}, {\"auc_decrease_std\", type number}}, \"en-US\"),",
+                "    TopFeatures = Table.FirstN(Table.Sort(Typed, {{\"auc_decrease_mean\", Order.Descending}}), 6)",
+                "in",
+                "    TopFeatures"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimDepartment",
+        "columns": [
+          {
+            "name": "Department",
+            "dataType": "string",
+            "lineageTag": "e1808be2-e8bc-4e15-908d-905627dab63a",
+            "sourceColumn": "Department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Department Display",
+            "dataType": "string",
+            "expression": "SWITCH('DimDepartment'[Department], \"Human Resources\", \"HR\", \"Research & Development\", \"R&D\", \"Sales\", \"Sales\", 'DimDepartment'[Department])",
+            "lineageTag": "2936db8c-695f-49f8-b806-fe4716bdbad3",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "73ee3464-29c5-4c19-8777-db3003d24e6d",
+        "partitions": [
+          {
+            "name": "DimDepartment",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    CompressedCsv = Binary.FromText(\"H4sIAAAAAAAC/3NJLUgsKslNzSvh8ijNTcxTCEotzi8tSk4t5gKyUhOLkjMU1BRcUstSc/ILwMqCE3OAkgB5hR3cOAAAAA==\", BinaryEncoding.Base64),",
+                "    DecodedCsv = Binary.Decompress(CompressedCsv, Compression.GZip),",
+                "    Rows = Csv.Document(DecodedCsv, [Delimiter=\",\", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Department\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

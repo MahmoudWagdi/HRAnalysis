@@ -1,0 +1,37 @@
+{
+  "purpose": "SYNTHETIC_DEMO_ONLY",
+  "note": "CSV snapshots were embedded in PBIP definition, NOT refreshed into any open Power BI Desktop session.",
+  "data_project_relative_path": "../HR_Analytics_Project",
+  "table_row_counts": {
+    "Employees": 1600,
+    "RiskSummary": 9,
+    "FeatureImportance": 14,
+    "DimDepartment": 3
+  },
+  "employees_labeled_left": 426,
+  "employees_labeled_stayed": 1174,
+  "embedded_csv_sha256": {
+    "Employees": "12bd6e4c87cc1cdd2fdb0576f45c534a307855628c9b0838008fff2a98f9bd04",
+    "RiskSummary": "cb5f13328f273ebbfd4ce776652c1555062d28175693bb7f34b2d9151dad48e5",
+    "FeatureImportance": "5d91a65cc9892c3287da31f4eb69ecda0331b4dc8fca58e42cb5aa165fc73c9b",
+    "DimDepartment": "6e2d03b2d512e14442c6fadecb8d5514e12d3023531f9272baebba9e41450049"
+  },
+  "n_test": 400,
+  "holdout": {
+    "roc_auc": 0.6556,
+    "average_precision": 0.394,
+    "brier_score": 0.1839,
+    "precision_at_0_50": 0.5294,
+    "recall_at_0_50": 0.0849,
+    "f1_at_0_50": 0.1463
+  },
+  "holdout_baseline": {
+    "roc_auc": 0.5,
+    "average_precision": 0.265,
+    "brier_score": 0.1948,
+    "precision_at_0_50": 0.0,
+    "recall_at_0_50": 0.0,
+    "f1_at_0_50": 0.0
+  },
+  "model_selected": "Calibrated Random Forest"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "PeopleIQ | HR Analytics",
+  "dataColors": [
+    "#4E70E7",
+    "#12A79D",
+    "#EAA65E",
+    "#E76570",
+    "#8C83E9",
+    "#4F9FCC",
+    "#91B96B",
+    "#A2B5D2"
+  ],
+  "background": "#F3F6FC",
+  "foreground": "#182844",
+  "tableAccent": "#4567F4",
+  "good": "#12A79D",
+  "neutral": "#EAA65E",
+  "bad": "#E76570",
+  "minimum": "#F1F5FF",
+  "center": "#CEDDFA",
+  "maximum": "#4E70E7",
+  "null": "#AEBCCD"
+}

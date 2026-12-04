@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "PeopleIQ_HR_Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f9923b49-974f-4de7-9d5f-ca87a33df267"
+  }
+}
