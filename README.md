@@ -6,7 +6,7 @@
 
 **A self-contained Power BI portfolio project for workforce analytics, attrition analysis, compensation and performance, and illustrative predictive risk reporting.**
 
-![Project Data Download]([https://img.shields.io/badge/Power%20BI-PBIP-F2C811?logo=powerbi&logoColor=black](https://drive.google.com/file/d/1ppM6CED4EBD6DphCLQfShxKDkiKLozMv/view?usp=sharing))
+[![Project Data Download](https://img.shields.io/badge/Project%20Data-Download-2EA44F?logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ppM6CED4EBD6DphCLQfShxKDkiKLozMv/view?usp=sharing)
 ![Power BI](https://img.shields.io/badge/Power%20BI-PBIP-F2C811?logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Measures-34495E)
 ![Power Query](https://img.shields.io/badge/Power%20Query-M-217346)
