@@ -12,7 +12,7 @@
 ![Power Query](https://img.shields.io/badge/Power%20Query-M-217346)
 ![Data](https://img.shields.io/badge/Data-Synthetic-64748B)
 
-[Open Power BI project](PeopleIQ_HR_Analytics.pbip) · [Download presentation](presentation/PeopleIQ_Animated.pptx) · [Arabic setup guide](docs/README_START_HERE_AR.md) · [Technical notes](docs/TECHNICAL_NOTES.md)
+[Open Power BI project](PeopleIQ_HR_Analytics.pbip) · [Google Drive Link](https://drive.google.com/file/d/1ppM6CED4EBD6DphCLQfShxKDkiKLozMv/view?usp=sharing) · [Arabic setup guide](docs/README_START_HERE_AR.md) · [Technical notes](docs/TECHNICAL_NOTES.md)
 
 ## Contents
 
